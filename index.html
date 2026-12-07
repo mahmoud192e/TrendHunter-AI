@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101713"><title>TrendHunter AI — اكتشف فرصتك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">T</span><span>TrendHunter<small>AI MARKET INTELLIGENCE</small></span></a>
+      <div class="side-label">القائمة الرئيسية</div>
+      <nav>
+        <a class="nav-link active" href="#home"><span>⌂</span> نظرة عامة</a>
+        <a class="nav-link" href="#discover"><span>⌕</span> اكتشف المنتجات</a>
+        <a class="nav-link" href="#adstudio"><span>✦</span> استوديو الإعلانات</a>
+        <a class="nav-link" href="#saved"><span>♡</span> منتجاتي المحفوظة</a>
+        <a class="nav-link" href="#social"><span>◎</span> تيك توك والسوشيال</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="trial-mini"><span class="live-dot"></span><b>تجربة مجانية</b><p id="sideTrial">10 أيام متاحة عند بدء التجربة</p><div class="progress"><i id="trialProgress"></i></div></div><div class="user-chip"><div class="avatar">TH</div><div><b>حساب تجريبي</b><small>السوق المصري · EGP</small></div><span class="dots">•••</span></div></div>
+    </aside>
+    <main class="main" id="home">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="القائمة">☰</button><div class="crumb">مساحة العمل <span>/</span> الرئيسية</div><div class="top-actions"><span class="market"><i></i> مصر · EGP</span><button class="icon-btn" title="الإشعارات">♧</button><div class="avatar small">TH</div></div></header>
+      <section class="welcome"><div><p class="eyebrow">MONDAY, DECEMBER 07, 2026</p><h1>خلّي البيانات <em>تسبقك بخطوة.</em></h1><p class="sub">اكتشف المنتجات الواعدة في السوق المصري، وحوّل فكرتك لإعلان قصير جاهز للمراجعة.</p></div><div class="welcome-badge"><span class="spark">✦</span><span><b>TrendHunter AI</b><small>نسخة تجريبية · 0.2</small></span></div></section>
+      <section class="stats"><article class="stat-card"><span class="stat-icon">⌕</span><small>السوق المستهدف</small><strong>مصر</strong><p>نبدأ محليًا ثم نتوسع</p></article><article class="stat-card"><span class="stat-icon">◷</span><small>مدة التجربة</small><strong id="daysLeft">10 أيام</strong><p>تبدأ عند أول تشغيل</p></article><article class="stat-card"><span class="stat-icon">▶</span><small>إعلانات اليوم</small><strong><span id="videoCount">0</span> / 1</strong><p>فيديو واحد يوميًا لكل حساب</p></article><article class="stat-card"><span class="stat-icon">♡</span><small>قائمة المتابعة</small><strong id="savedCount">0</strong><p>منتجات محفوظة على جهازك</p></article></section>
+      <section class="section" id="discover"><div class="section-head"><div><p class="eyebrow">PRODUCT DISCOVERY</p><h2>اختار منتجك</h2><p>اكتب اسم المنتج أو الفئة اللي بتدور عليها.</p></div><span class="soft-tag">السوق المصري أولًا</span></div>
+        <div class="search-panel"><div class="search-input"><span>⌕</span><input id="productSearch" placeholder="مثال: أدوات المطبخ، إكسسوارات الموبايل..."/><button id="searchBtn">ابحث</button></div><div class="filters"><select id="category"><option value="all">كل الفئات</option><option>إلكترونيات</option><option>منزل ومطبخ</option><option>جمال وعناية</option><option>أزياء وإكسسوارات</option><option>رياضة</option></select><select id="sort"><option>الأكثر صلة</option><option>الأحدث</option><option>فرص محتملة</option></select><span class="source-note">النتائج الحقيقية تتطلب توصيل مصدر بيانات</span></div></div>
+        <div class="empty-state" id="results"><div class="empty-symbol">⌕</div><b>ابدأ البحث عن منتج</b><p>لن نعرض أرقام طلب أو أسعارًا وهمية. عند ربط مصدر البيانات ستظهر النتائج الموثقة هنا.</p></div>
+      </section>
+      <section class="section studio" id="adstudio"><div class="section-head"><div><p class="eyebrow">AI AD STUDIO</p><h2>حوّل منتجك لإعلان فيديو</h2><p>جهّز وصف المنتج، واكتب أهم ميزة عايز توصلها للعميل.</p></div><span class="daily-pill"><span class="live-dot"></span> فيديو واحد كل يوم</span></div>
+        <div class="studio-grid"><div class="form-card"><div class="field"><label for="adProduct">اسم المنتج</label><input id="adProduct" placeholder="مثال: زجاجة مياه حرارية"/></div><div class="field"><label for="adBenefit">الميزة الأساسية</label><input id="adBenefit" placeholder="مثال: بتحافظ على السخونة والبرودة لساعات"/></div><div class="field-row"><div class="field"><label for="audience">الجمهور المستهدف</label><select id="audience"><option>الشباب</option><option>الأمهات والعائلات</option><option>الطلاب</option><option>أصحاب الأعمال</option><option>الجميع</option></select></div><div class="field"><label for="style">ستايل الإعلان</label><select id="style"><option>واقعي تجاري</option><option>UGC — تجربة عميل</option><option>سينمائي</option><option>حيوي وسريع</option></select></div></div><div class="field"><label for="adNotes">تفاصيل إضافية (اختياري)</label><textarea id="adNotes" rows="3" placeholder="السعر، العرض، اللون، طريقة الاستخدام..."></textarea></div><div class="field"><label class="upload-label" for="productImage">＋ ارفع صورة المنتج (اختياري)</label><input id="productImage" type="file" accept="image/*" hidden/><small id="fileName">صورة واضحة للمنتج تساعد على إخراج أفضل</small></div><button class="secondary-btn full" id="scriptBtn" type="button">✦ اكتب سيناريو الإعلان بالذكاء الاصطناعي</button><div class="field"><label for="scriptOutput">سيناريو الإعلان (يمكنك تعديله)</label><textarea id="scriptOutput" rows="5" placeholder="اضغط على زر كتابة السيناريو ليظهر هنا..."></textarea></div><button class="primary-btn full" id="generateBtn">✦ جهّز إعلان الفيديو <span>25 ثانية</span></button><p class="fine-print">قبل التوليد، راجع وصف المنتج. لا نضيف ادعاءات أو خصائص غير مؤكدة.</p></div>
+          <div class="preview-card"><div class="preview-top"><span>معاينة فكرة الإعلان</span><span class="status-dot">● غير مولّد</span></div><div class="phone-preview"><div class="phone-screen"><div class="play-orbit">▶</div><div class="preview-caption"><small>YOUR PRODUCT · YOUR STORY</small><b id="previewTitle">منتجك يستحق أن يُرى</b><span id="previewBenefit">هنجهّز لك فكرة إعلان قصيرة وجذابة</span></div><div class="preview-footer"><span>9:16 VERTICAL</span><span>00:25</span></div></div></div><div class="scene-row"><span><b>01</b> جذب الانتباه</span><span><b>02</b> عرض الميزة</span><span><b>03</b> دعوة للشراء</span></div><div class="provider-note"><span>✦</span><p><b>محرك الفيديو</b><small>يعمل عبر خادمك بعد ضبط مفاتيح OpenAI وGoogle Cloud.</small></p></div></div></div>
+        <div class="notice" id="generationNotice" hidden></div>
+      </section>
+      <section class="section bottom-grid" id="saved"><div class="saved-card"><div class="section-head compact"><div><p class="eyebrow">SAVED PRODUCTS</p><h2>منتجاتك المحفوظة</h2></div><span class="soft-tag" id="savedLabel">0 منتج</span></div><div class="empty-saved" id="savedList">لسه مفيش منتجات محفوظة. احفظ المنتجات اللي تلفت انتباهك أثناء البحث.</div></div><div class="social-card" id="social"><p class="eyebrow">SOCIAL COMMERCE</p><h2>جهّز محتواك لتيك توك</h2><p>الإعلان الناتج تقدر تراجعه وبعدها تنشره بنفسك على قنواتك.</p><div class="social-links"><a href="https://www.tiktok.com/" target="_blank" rel="noopener">♪ TikTok <span>↗</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener">◎ Instagram <span>↗</span></a><a href="https://www.facebook.com/" target="_blank" rel="noopener">f Facebook <span>↗</span></a></div><small>النشر التلقائي غير مفعّل في هذه النسخة.</small></div></section>
+      <footer>© 2026 TrendHunter AI <span>صُنع ليحوّل البحث لقرارات أذكى.</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body></html>
